@@ -4,7 +4,7 @@ public class SearchBinary {
     public static void binarySearch(int search) {
 
         // Llamamos al dataset
-        int[] number = DataSet.numbers;
+        int[] number = Dataset.numbers;
 
         int start = 0;
         int end = number.length - 1;
