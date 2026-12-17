@@ -1,48 +1,33 @@
+public class Binario {
 
-public class SearchBinary {
+    public static void buscar(int[] number, int search) {
 
-    public static void binarySearch(int search) {
-
-        int[] number = Dataset.numbers;
+        System.out.println("BUSQUEDA BINARIA");
 
         int start = 0;
-        int end = number.length - 1;
+        int fin = number.length - 1;
 
-        int comparisons = 0;
+        while (start <= fin) {
 
-        while (start <= end) {
+            int medio = (start + fin) / 2;
 
-            int medium = (start + end) / 2;
+            System.out.println("Review: " + number[medio]);
 
-            comparisons++;
+            if (number[medio] == search) {
 
-            System.out.println("Review: " + number[medium]);
-
-            if (number[medium] == search) {
-
-                System.out.println("Number found at index: " + medium);
-                System.out.println("Comparisons: " + comparisons);
-
+                System.out.println("Encontrado en posicion: " + medio);
                 return;
 
-            } else if (number[medium] < search) {
+            } else if (number[medio] < search) {
 
-                start = medium + 1;
+                start = medio + 1;
 
             } else {
 
-                end = medium - 1;
+                fin = medio - 1;
             }
         }
 
-        System.out.println("Number not found");
-        System.out.println("Comparisons: " + comparisons);
-    }
-
-    public static void main(String[] args) {
-
-        binarySearch(15);
-
+        System.out.println("No encontrado");
     }
 }
-
