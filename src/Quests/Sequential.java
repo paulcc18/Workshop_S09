@@ -1,9 +1,8 @@
-public class Search_sequential {
-    public static void main(String[] args) {
+public class Secuencial {
 
-        int[] number = {5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55};
+    public static void buscar(int[] number, int search) {
 
-        int search = 40;
+        System.out.println("BUSQUEDA SECUENCIAL");
 
         for (int i = 0; i < number.length; i++) {
 
@@ -11,11 +10,11 @@ public class Search_sequential {
 
             if (number[i] == search) {
 
-                System.out.println("Find in position: " + i);
-
-                break;
+                System.out.println("Encontrado en posicion: " + i);
+                return;
             }
         }
+
+        System.out.println("No encontrado");
     }
 }
-
