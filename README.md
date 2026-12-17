@@ -41,30 +41,23 @@ java -cp bin Main.main
 
 ## Example Output
 
-Searching for `target = 40` in `{5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55}`:
+Searching for `target = 15` in `{5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55}`:
 
 ```text
 SEQUENTIAL SEARCH
 Review: 5
 Review: 10
 Review: 15
-Review: 20
-Review: 25
-Review: 30
-Review: 35
-Review: 40
-Found at index: 7
+Found at index: 2
 
 BINARY SEARCH
 Review: 30
-Review: 45
-Review: 35
-Review: 40
-Found at index: 7
+Review: 15
+Found at index: 2
 ```
 
 ## Authors
 * `CriistianEspinosa`
 * `paulcc18`
 * `CarlosJoels`
-* `Gaby`
+* `Gab`
